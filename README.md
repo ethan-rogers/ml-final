@@ -24,12 +24,12 @@ Can someones amount of nocturnal sleep hours be predicted from gender, age, dail
 
 Which methods from the course will you apply? Pick at least two to compare.
 
-- [x] k-NN
-- [x] k-Means
-- [x] Linear Regression
-- [v] Polynomial Regression
-- [v] Neural Network (MLP)
-- [x] Other: ___
+- [ ] k-NN
+- [ ] k-Means
+- [ ] Linear Regression
+- [x] Polynomial Regression
+- [x] Neural Network (MLP)
+- [ ] Other: ___
 
 Briefly explain why these methods are appropriate for your question.
 
